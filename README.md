@@ -4,7 +4,7 @@
 
 **Solis** è una lingua romanza pianificata, progettata per essere naturale, fluida ed espressiva. Si fonda sul patrimonio lessicale e grammaticale di **italiano, spagnolo, francese, portoghese, catalano e occitano**, conservandone la vitalità organica — irregolarità storiche comprese — in una norma trasparente e immediatamente leggibile in tutta l'area romanza.
 
-Questa cartella (`solis/`) è l'**edizione canonica v3.0** che consolida tutta la documentazione del progetto, i fascicoli PDF originali, il dizionario normalizzato diviso in 11 sezioni, la collana dei classici con parafrasi e il nuovo portale web integrale ([`web/index.html`](web/index.html)).
+Questa cartella contiene i **sorgenti Markdown dell'edizione canonica v3.0**, il dizionario normalizzato diviso in 11 sezioni, la collana dei classici con parafrasi e il portale web integrale ([`web/index.html`](web/index.html)). I PDF originali sono tenuti separati in [`solis-pdf/`](solis-pdf/), così da distinguere chiaramente i documenti sorgente dalle relative edizioni PDF.
 
 ---
 
